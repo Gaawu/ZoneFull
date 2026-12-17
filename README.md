@@ -16,8 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>下载最新版本</b></a> ·
-  <a href="../../releases/latest/download/ZoneFull.exe">直接下载 ZoneFull.exe</a> ·
+  <a href="../../releases/latest/download/ZoneFull.exe"><b>下载最新版本</b></a> ·
   Windows 10 / 11 64 位 · 单文件 417 KB · 免安装
 </p>
 
